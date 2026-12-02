@@ -45,6 +45,25 @@
       "changeable": 1
     },
     {
+      "key": "os_dbku",
+      "name": "✅独播库",
+      "type": 3,
+      "api": "./py/maccms.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "host": "https://www.dbku.tv",
+        "classes": "日韩剧$15#陆剧$13#台泰剧$14#连续剧$2#电影$1#综艺$3",
+        "list": "/vodshow/{tid}--------{pg}---.html",
+        "search": "/vodsearch/-------------.html?wd={wd}",
+        "detail": "/voddetail/{id}.html",
+        "detail_re": "/voddetail/(\\d+)\\.html",
+        "play_re": "/vodplay/\\d+-(\\d+)-(\\d+)\\.html"
+      }
+    },
+    {
       "key": "os_bttwoo",
       "name": "✅两个BT",
       "type": 3,
